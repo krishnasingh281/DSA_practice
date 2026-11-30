@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/1140-stone-game-ii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/krishnasingh281/DSA_practice/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1260-shift-2d-grid](https://github.com/krishnasingh281/DSA_practice/tree/master/1260-shift-2d-grid) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnasingh281/DSA_practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/krishnasingh281/DSA_practice/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/krishnasingh281/DSA_practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krishnasingh281/DSA_practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/krishnasingh281/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/krishnasingh281/DSA_practice/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/krishnasingh281/DSA_practice/tree/master/0904-fruit-into-baskets) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnasingh281/DSA_practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/krishnasingh281/DSA_practice/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/krishnasingh281/DSA_practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krishnasingh281/DSA_practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/krishnasingh281/DSA_practice/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/krishnasingh281/DSA_practice/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/krishnasingh281/DSA_practice/tree/master/0901-online-stock-span) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishnasingh281/DSA_practice/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
