@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/krishnasingh281/DSA_practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/krishnasingh281/DSA_practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/krishnasingh281/DSA_practice/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/krishnasingh281/DSA_practice/tree/master/0054-spiral-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/krishnasingh281/DSA_practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/krishnasingh281/DSA_practice/tree/master/0118-pascals-triangle) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/krishnasingh281/DSA_practice/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/krishnasingh281/DSA_practice/tree/master/1260-shift-2d-grid) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/krishnasingh281/DSA_practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/krishnasingh281/DSA_practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/krishnasingh281/DSA_practice/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/krishnasingh281/DSA_practice/tree/master/1260-shift-2d-grid) |
 ## Enumeration
 |  |
