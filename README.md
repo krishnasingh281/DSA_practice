@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnasingh281/DSA_practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/krishnasingh281/DSA_practice/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/krishnasingh281/DSA_practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/krishnasingh281/DSA_practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/krishnasingh281/DSA_practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/krishnasingh281/DSA_practice/tree/master/0287-find-the-duplicate-number) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/krishnasingh281/DSA_practice/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/krishnasingh281/DSA_practice/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/krishnasingh281/DSA_practice/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/krishnasingh281/DSA_practice/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/krishnasingh281/DSA_practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/krishnasingh281/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/krishnasingh281/DSA_practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/krishnasingh281/DSA_practice/tree/master/0018-4sum) |
 | [0148-sort-list](https://github.com/krishnasingh281/DSA_practice/tree/master/0148-sort-list) |
+| [0229-majority-element-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/krishnasingh281/DSA_practice/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnasingh281/DSA_practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnasingh281/DSA_practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0229-majority-element-ii) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/krishnasingh281/DSA_practice/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Ordered Set
 |  |
@@ -385,4 +389,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/krishnasingh281/DSA_practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/krishnasingh281/DSA_practice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
